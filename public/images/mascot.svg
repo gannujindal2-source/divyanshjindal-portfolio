@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <!-- Background - gradient circle -->
+  <circle cx="128" cy="128" r="128" fill="url(#gradient)"/>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stopColor="#1e40af"/>
+      <stop offset="1" stopColor="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Head -->
+  <circle cx="128" cy="108" r="64" fill="#f3f4f6"/>
+
+  <!-- Hair -->
+  <path d="M64 108C64 76 96 64 128 64C160 64 192 76 192 108" fill="#1f2937"/>
+
+  <!-- Eyes -->
+  <circle cx="108" cy="108" r="12" fill="#1f2937"/>
+  <circle cx="148" cy="108" r="12" fill="#1f2937"/>
+  <circle cx="108" cy="108" r="5" fill="#f3f4f6"/>
+  <circle cx="148" cy="108" r="5" fill="#f3f4f6"/>
+
+  <!-- Smile -->
+  <path d="M96 140C112 160 144 160 160 140" stroke="#1f2937" strokeWidth="6" fill="none" strokeLinecaps="round"/>
+
+  <!-- Programming symbols around head -->
+  <text x="128" y="80" fontSize="24" textAnchor="middle" fill="#1e40af">💻</text>
+
+  <!-- Roblox-style body -->
+  <rect x="80" y="172" width="96" height="64" rx="8" fill="#1f2937"/>
+
+  <!-- Shirt -->
+  <rect x="88" y="180" width="80" height="48" rx="4" fill="#1e40af"/>
+
+  <!-- Hoodie strings -->
+  <line x1="88" y1="180" x2="80" y2="192" stroke="#1f2937" strokeWidth="4"/>
+  <line x1="168" y1="180" x2="176" y2="192" stroke="#1f2937" strokeWidth="4"/>
+
+  <!-- Arms -->
+  <rect x="28" y="196" width="20" height="40" rx="4" fill="#1f2937"/>
+  <rect x="208" y="196" width="20" height="40" rx="4" fill="#1f2937"/>
+
+  <!-- Hands -->
+  <circle cx="38" cy="220" r="8" fill="#1e40af"/>
+  <circle cx="218" cy="220" r="8" fill="#1e40af"/>
+
+  <!-- Legs -->
+  <rect x="80" y="244" width="20" height="36" rx="4" fill="#1f2937"/>
+  <rect x="156" y="244" width="20" height="36" rx="4" fill="#1f2937"/>
+
+  <!-- Feet -->
+  <circle cx="90" cy="276" r="12" fill="#1f2937"/>
+  <circle cx="166" cy="276" r="12" fill="#1f2937"/>
+</svg>
