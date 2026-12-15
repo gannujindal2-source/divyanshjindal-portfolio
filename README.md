@@ -4,8 +4,9 @@ A creative portfolio website showcasing work in design, marketing, and web devel
 
 ## 🌐 Live Site
 
-- **GitHub Pages**: https://gannujindal2-source.github.io/divyanshjindal-portfolio/
-- **runs-on.dev**: Claim at `divyanshjindal.runs-on.dev`
+- **GitHub Pages**: `https://gannujindal2-source.github.io/divyanshjindal-portfolio/`
+
+> ⚠️ GitHub Pages requires manual enablement. Navigate to repository **Settings > Pages > Source** and select "gh-pages" branch to activate the site.
 
 ## 🚀 Tech Stack
 
@@ -24,7 +25,7 @@ A creative portfolio website showcasing work in design, marketing, and web devel
 │   ├── hooks/        # Custom React hooks
 │   └── index.css     # Compiled Tailwind CSS
 ├── .github/          # CI/CD workflows
-├── dist/             # Production build
+├── dist/             # Production build (generated)
 └── package.json      # Dependencies & scripts
 ```
 
