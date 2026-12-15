@@ -4,8 +4,8 @@ A creative portfolio website showcasing work in design, marketing, and web devel
 
 ## 🌐 Live Site
 
-- **GitHub Pages**: Available on master branch deployment
-- **runs-on.dev**: Configure at `divyanshjindal.runs-on.dev`
+- **GitHub Pages**: https://gannujindal2-source.github.io/divyanshjindal-portfolio/
+- **runs-on.dev**: Claim at `divyanshjindal.runs-on.dev`
 
 ## 🚀 Tech Stack
 
