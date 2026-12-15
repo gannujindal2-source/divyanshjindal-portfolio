@@ -31,10 +31,10 @@ jobs:
           path: ./dist
 
       - name: Deploy to GitHub Pages
-        id: deployment
+        id: github-pages
         uses: actions/deploy-pages@v4
 
-  runs-on-dev:
+  deploy-runs-on-dev:
     runs-on: ubuntu-latest
     needs: build
     steps:
